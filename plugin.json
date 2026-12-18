@@ -1,0 +1,17 @@
+{
+  "name": "aut-google-workspace-appscript",
+  "displayName": "Automating Google Sheets, Docs, and Gmail with Google Apps Script (Tự động hóa Google Sheets, Docs và Gmail bằng Google Apps Script)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-google-workspace-appscript",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automating Google Sheets, Docs, and Gmail with Google Apps Script | Tự động hóa Google Sheets, Docs và Gmail bằng Google Apps Script - Phát triển script tự động hóa Google Apps Script",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-google-workspace-appscript (Tự động hóa Google Sheets, Docs và Gmail bằng Google Apps Script) to my current task",
+    "Validate inputs and checklist for aut-google-workspace-appscript"
+  ]
+}
